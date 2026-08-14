@@ -22,3 +22,8 @@ Compile with g++:
 Execute the compiled binary:
    `./portal`   (Linux/Mac)
    `portal.exe` (Windows)
+
+
+## Project Structure
+- `main.cpp` — entry point
+- `login.cpp`, `profile.cpp`, `dashboard.cpp`, `settings.cpp` — feature modules
