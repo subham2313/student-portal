@@ -26,7 +26,7 @@ void printMenu() {
 int main() {
     printWelcomeMessage();
     greetUser();
-    //printMenu();
+    printMenu();
 
     int num1 = 5;
     int num2 = 10;
