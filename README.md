@@ -16,3 +16,9 @@ features: authentication, profile management, a dashboard, and settings.
 ## Build
 Compile with g++:
    `g++ -std=c++17 -o portal main.cpp`
+
+
+## Run
+Execute the compiled binary:
+   `./portal`   (Linux/Mac)
+   `portal.exe` (Windows)
