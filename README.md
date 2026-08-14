@@ -12,3 +12,7 @@ features: authentication, profile management, a dashboard, and settings.
    `git clone https://github.com/subham2313/student-portal.git`
 2. Move into the project folder:
    `cd student-portal`
+
+## Build
+Compile with g++:
+   `g++ -std=c++17 -o portal main.cpp`
