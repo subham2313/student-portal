@@ -14,9 +14,19 @@ int addNumbers(int a, int b) {
     return a + b;
 }
 
+void printMenu() {
+    std::cout << "\n===== Student Portal Menu =====" << std::endl;
+    std::cout << "1. Login" << std::endl;
+    std::cout << "2. Profile" << std::endl;
+    std::cout << "3. Dashboard" << std::endl;
+    std::cout << "4. Settings" << std::endl;
+    std::cout << "5. Exit" << std::endl;
+}
+
 int main() {
     printWelcomeMessage();
     greetUser();
+    //printMenu();
 
     int num1 = 5;
     int num2 = 10;
