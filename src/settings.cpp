@@ -20,3 +20,12 @@ public:
             std::cout << k << ": " << v << std::endl;
     }
 };
+
+int main() {
+    Settings s;
+    s.printAll();
+    s.set("theme", "dark");
+    s.set("language", "en-US");
+    s.printAll();
+    return 0;
+}
