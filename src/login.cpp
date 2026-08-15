@@ -13,6 +13,7 @@ public:
     }
 
     bool authenticate(const std::string& username, const std::string& password) {
+    if (username.empty() || password.empty()) return false;
     auto it = credentials.find(username);
     if (it == credentials.end()) return false;
     return it->second == password;
