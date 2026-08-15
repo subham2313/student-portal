@@ -10,4 +10,7 @@ public:
         preferences["theme"] = "light";
         preferences["notifications"] = "enabled";
     }
+    void set(const std::string& key, const std::string& value) {
+        preferences[key] = value;
+    }
 };
