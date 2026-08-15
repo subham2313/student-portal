@@ -10,7 +10,13 @@ public:
         preferences["theme"] = "light";
         preferences["notifications"] = "enabled";
     }
-    void set(const std::string& key, const std::string& value) {
+   void set(const std::string& key, const std::string& value) {
         preferences[key] = value;
+    }
+
+    void printAll() const {
+        std::cout << "\n--- Settings ---" << std::endl;
+        for (const auto& [k, v] : preferences)
+            std::cout << k << ": " << v << std::endl;
     }
 };
