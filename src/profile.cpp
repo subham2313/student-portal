@@ -18,3 +18,12 @@ void displayProfile(const StudentProfile& p) {
     std::cout << "Department: " << p.department << std::endl;
     std::cout << "Year: " << p.year << std::endl;
 }
+
+
+int main() {
+    StudentProfile p{"Jane Doe", "2026202006", "Computer Science", 2};
+    displayProfile(p);
+    updateDepartment(p, "Data Science");
+    displayProfile(p);
+    return 0;
+}
