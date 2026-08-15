@@ -19,3 +19,20 @@ public:
 }
     
 };
+int main() {
+    LoginSystem system;
+    system.registerUser("student1", "pass123");
+
+    std::string user, pass;
+    std::cout << "Username: ";
+    std::cin >> user;
+    std::cout << "Password: ";
+    std::cin >> pass;
+
+    if (system.authenticate(user, pass))
+        std::cout << "Login successful!" << std::endl;
+    else
+        std::cout << "Invalid credentials." << std::endl;
+
+    return 0;
+}
