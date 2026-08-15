@@ -23,6 +23,7 @@ void printDashboard(const std::vector<Course>& courses) {
     }
     if (!courses.empty())
         std::cout << "Average: " << (total / courses.size()) << "%" << std::endl;
+        std::cout << "Total Courses: " << courses.size() << std::endl;
 }
 
 int main() {
