@@ -27,3 +27,6 @@ Execute the compiled binary:
 ## Project Structure
 - `main.cpp` — entry point
 - `login.cpp`, `profile.cpp`, `dashboard.cpp`, `settings.cpp` — feature modules
+
+## License
+This project is for educational purposes as part of a Git version control lab assignment.
