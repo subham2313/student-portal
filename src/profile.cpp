@@ -7,7 +7,10 @@ struct StudentProfile {
     std::string department;
     int year;
 };
-
+void updateDepartment(StudentProfile& p, const std::string& newDept) {
+    p.department = newDept;
+    std::cout << "Department updated to: " << newDept << std::endl;
+}
 void displayProfile(const StudentProfile& p) {
     std::cout << "\n--- Student Profile ---" << std::endl;
     std::cout << "Name: " << p.name << std::endl;
