@@ -18,6 +18,9 @@ void displayProfile(const StudentProfile& p) {
     std::cout << "Department: " << p.department << std::endl;
     std::cout << "Year: " << p.year << std::endl;
 }
+bool isValidRollNumber(const std::string& roll) {
+    return roll.length() == 10;
+}
 
 
 int main() {
