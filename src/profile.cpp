@@ -7,3 +7,11 @@ struct StudentProfile {
     std::string department;
     int year;
 };
+
+void displayProfile(const StudentProfile& p) {
+    std::cout << "\n--- Student Profile ---" << std::endl;
+    std::cout << "Name: " << p.name << std::endl;
+    std::cout << "Roll Number: " << p.rollNumber << std::endl;
+    std::cout << "Department: " << p.department << std::endl;
+    std::cout << "Year: " << p.year << std::endl;
+}
