@@ -21,6 +21,7 @@ void printMenu() {
     std::cout << "3. Dashboard" << std::endl;
     std::cout << "4. Settings" << std::endl;
     std::cout << "5. Exit" << std::endl;
+    std::cout << "Select an option (1-5): ";
 }
 
 int main() {
