@@ -19,6 +19,11 @@ public:
         for (const auto& [k, v] : preferences)
             std::cout << k << ": " << v << std::endl;
     }
+     void resetToDefaults() {
+        preferences.clear();
+        preferences["theme"] = "light";
+        preferences["notifications"] = "enabled";
+    }
 };
 
 int main() {
