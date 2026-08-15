@@ -7,9 +7,20 @@ struct Course {
     double grade;
 };
 
+//void printDashboard(const std::vector<Course>& courses) {
+//    std::cout << "\n--- Dashboard ---" << std::endl;
+//    for (const auto& c : courses) {
+//        std::cout << c.name << ": " << c.grade << "%" << std::endl;
+//    }
+//}
+
 void printDashboard(const std::vector<Course>& courses) {
     std::cout << "\n--- Dashboard ---" << std::endl;
+    double total = 0;
     for (const auto& c : courses) {
         std::cout << c.name << ": " << c.grade << "%" << std::endl;
+        total += c.grade;
     }
+    if (!courses.empty())
+        std::cout << "Average: " << (total / courses.size()) << "%" << std::endl;
 }
